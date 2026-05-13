@@ -1,0 +1,15 @@
+source-repository-package
+  type: git
+  location: https://github.com/dancewithheart/lukko.git
+  tag: 4397f8fe3d0f6a7df376a3d4abd80fb8bc3142c6
+
+source-repository-package
+  type: git
+  location: https://github.com/dancewithheart/zinza.git
+  tag: 2c26a80c6332c595d0c42132f1253841857c51c4
+
+source-repository-package
+  type: git
+  location: https://github.com/dancewithheart/generic-lens-lite.git
+  tag: 7710ee07a171789e2dc014a3c82f3a824499edeb
+  subdir: generic-lens-lite
